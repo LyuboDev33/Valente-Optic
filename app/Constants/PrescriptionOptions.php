@@ -17,7 +17,7 @@ class PrescriptionOptions
     {
         return array_map(function ($value) {
             return number_format($value, 2, '.', '');
-        }, range(-4, 4, 0.25));
+        }, range(-20, 20, 0.25));
     }
 
 
@@ -28,7 +28,7 @@ class PrescriptionOptions
     {
         return array_map(function ($value) {
             return number_format($value, 2, '.');
-        }, range(-2, 2, 0.25));
+        }, range(-10, 10, 0.25));
     }
 
 
