@@ -530,19 +530,17 @@
                                         <strong>Начин на доставка:</strong>
 
                                         @switch($order->delivery_method)
-                                            @case('office')
-                                                До офис на Еконт
-                                                @break
-                                            @case('speedy')
-                                                До офис на Спиди
-                                                @break
-                                            @case('pigeon')
-                                                До офис на Pigeon Express
-                                                @break
-                                            @default
+                                            @case('personal')
                                                 До личен адрес
-                                        @endswitch
+                                            @break
 
+                                            @case('office')
+                                                До офис на Спиди
+                                            @break
+
+                                            @default
+                                                Неуточнен начин на доставка
+                                        @endswitch
                                         <br>
 
                                         @if ($order->city)

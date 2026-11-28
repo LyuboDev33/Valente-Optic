@@ -436,9 +436,8 @@ class OrdersController extends Controller
                 }
 
                 $courier = match ($validated['delivery_method']) {
-                    'office' => 'ekont',
-                    'speedy' => 'speedy',
-                    'pigeon' => 'pigeon',
+                    'office' => 'speedy',
+                    'personal' => null,
                     default => null,
                 };
 
