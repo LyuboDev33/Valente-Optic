@@ -286,14 +286,9 @@ class AdminProductsController extends Controller
             $galleryNames = $product->gallery ?? [];
 
             if ($request->hasFile('gallery')) {
-                foreach ($galleryNames as $oldGallery) {
-                    $oldPath = public_path('/assets/images/product_gallery/' . $oldGallery);
+                $newGalleryNames = ImageService::uploadGalleryImages($request->file('gallery'), '/assets/images/product_gallery');
 
-                    if (file_exists($oldPath)) {
-                        @unlink($oldPath);
-                    }
-                }
-                $galleryNames = ImageService::uploadGalleryImages($request->file('gallery'), '/assets/images/product_gallery');
+                $galleryNames = array_merge($galleryNames, $newGalleryNames);
             }
 
             $product->update([
