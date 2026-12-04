@@ -35,7 +35,7 @@
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/choices.js/public/assets/styles/choices.min.css">
 
-    <script src="https://cdn.tiny.cloud/1/v2rtxhtgnbmw7x4hswnvpvejzuaankjl6lfde5n3swkjawjo/tinymce/8/tinymce.min.js"
+    <script src="https://cdn.tiny.cloud/1/yjerfpd62sv679dzeav0s4qgssu4bq5fs90cuka1jtba005m/tinymce/8/tinymce.min.js"
         referrerpolicy="origin" crossorigin="anonymous"></script>
 
     <script src="/assets/js/jquery-3.6.0.min.js?v=<?php echo time(); ?>"></script>
